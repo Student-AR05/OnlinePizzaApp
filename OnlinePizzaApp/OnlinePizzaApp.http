@@ -1,0 +1,6 @@
+@OnlinePizzaApp_HostAddress = http://localhost:5226
+
+GET {{OnlinePizzaApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
